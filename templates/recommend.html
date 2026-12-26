@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% from 'partials/_macros.html' import page_header %}
+{% block content %}
+{{ page_header('Recommendation Studio', 'What do you need to get done?', 'Describe your work task. You will get ranked tools with match scores, plain-language reasons, and a full score breakdown.') }}
+
+<div class="layout-2">
+  <div class="stack">
+    <form id="rec-form" class="card stack" novalidate aria-labelledby="studio-h">
+      <h2 id="studio-h" class="sr-only">Describe your task</h2>
+      <div class="field">
+        <div class="row between">
+          <label for="task">Your task</label>
+          <span class="counter" id="task-count" aria-live="polite">0 / 3,000</span>
+        </div>
+        <div class="voice-wrap">
+          <textarea class="textarea" id="task" data-voice-max="3000" name="task" rows="5" placeholder="e.g. I need to analyze a CSV file of monthly sales and create charts for my manager. Free tools preferred." aria-describedby="task-error task-hint"></textarea>
+          <button type="button" class="voice-btn" data-voice-for="task" aria-label="Start voice input" aria-pressed="false" title="Voice input"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10v1a7 7 0 0 0 14 0v-1M12 18v4M8 22h8"/></svg></button>
+        </div>
+        <div class="voice-status" data-voice-status="task" role="status"></div>
+        <div class="field-error" id="task-error" role="alert"></div>
+        <div class="field-hint" id="task-hint">Tip: mention your input (CSV, PDF, audio…) and the output you want. Press Ctrl/⌘ + Enter to submit.</div>
+      </div>
+      <div>
+        <p class="section-label">Try an example</p>
+        <div class="chips" id="examples"></div>
+      </div>
+      <div class="row">
+        <button type="submit" class="btn btn-primary" id="rec-submit">✦ Get recommendations</button>
+        <button type="button" class="btn btn-ghost" id="rec-reset">Reset</button>
+      </div>
+    </form>
+
+    <section id="rec-results" aria-live="polite" aria-label="Recommendation results"></section>
+  </div>
+
+  <aside class="card panel-sticky stack" aria-labelledby="filters-h">
+    <h2 id="filters-h" style="margin:0">Filters &amp; options</h2>
+    <label class="switch"><input type="checkbox" id="free_only" form="rec-form"><span class="track" aria-hidden="true"></span><span>Free plan only</span></label>
+    <div class="field"><label for="f-pricing">Pricing</label><select class="select" id="f-pricing" form="rec-form"><option value="">Any</option></select></div>
+    <div class="field"><label for="f-difficulty">Difficulty</label>
+      <select class="select" id="f-difficulty" form="rec-form"><option value="">Any</option><option>Easy</option><option>Medium</option><option>Hard</option></select></div>
+    <div class="field"><label for="f-category">Category</label><select class="select" id="f-category" form="rec-form"><option value="">Any</option></select></div>
+    <div class="field"><label for="f-platform">Platform</label><select class="select" id="f-platform" form="rec-form"><option value="">Any</option></select></div>
+    <div class="field"><label for="top_k">Number of results</label>
+      <select class="select" id="top_k" form="rec-form"><option>3</option><option>5</option><option>8</option><option>10</option></select></div>
+    <div class="alert warn" id="filter-note" hidden>Filter options could not be loaded; you can still run a search without them.</div>
+    <p class="field-hint" style="margin:0">Capability-level preferences (for example “must support web search”) are not offered: the recommendation API ignores them, so the engine infers capabilities from your task description instead.</p>
+  </aside>
+</div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/recommendation.js') }}"></script>{% endblock %}

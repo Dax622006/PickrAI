@@ -1,0 +1,61 @@
+/* ==========================================================================
+   Dashboard & analytics — KPI tiles, SVG charts, ranked lists
+   ========================================================================== */
+
+.kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(165px, 1fr)); gap: 14px; }
+.kpi { position: relative; padding: 18px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--border); overflow: hidden; }
+.kpi .kpi-label { font-size: .85rem; color: var(--text-muted); font-weight: 600; }
+.kpi .kpi-value { font-size: 2rem; font-weight: 700; letter-spacing: -.02em; margin: 6px 0 2px; font-variant-numeric: tabular-nums; }
+.kpi .kpi-sub { color: var(--text-muted); font-size: .8rem; }
+
+.chart-card { display: grid; gap: 12px; align-content: start; }
+.chart { width: 100%; }
+.chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.chart text { fill: var(--text-muted); font-family: var(--font); font-size: 11px; }
+.chart .axis { stroke: var(--border-strong); stroke-width: 1; }
+.chart .grid-line { stroke: var(--border); stroke-width: 1; stroke-dasharray: 3 4; }
+.chart .bar-rect { transition: opacity .15s; }
+.chart .bar-rect:hover { opacity: .8; }
+.chart .line-path { fill: none; stroke: var(--accent-2); stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+.chart .dot { fill: var(--bg); stroke: var(--accent-2); stroke-width: 2; }
+.chart .value-label { fill: var(--text); font-weight: 650; }
+
+.hbar-list { display: grid; gap: 12px; }
+.hbar { display: grid; gap: 5px; }
+.hbar-top { display: flex; justify-content: space-between; gap: 10px; font-size: .85rem; }
+.hbar-top span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hbar-top span:last-child { color: var(--text-muted); font-variant-numeric: tabular-nums; flex: none; }
+.hbar-track { height: 8px; border-radius: 999px; background: var(--surface-3); overflow: hidden; }
+.hbar-track > i { display: block; height: 100%; border-radius: inherit; background: var(--gradient); }
+
+.donut-wrap { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 20px; align-items: center; }
+.donut-wrap svg { width: 150px; height: 150px; }
+.donut-center { fill: var(--text); font-size: 20px; font-weight: 750; font-family: var(--font); }
+.donut-sub { fill: var(--text-faint); font-size: 9px; font-family: var(--font); }
+.legend { display: grid; gap: 8px; font-size: .85rem; }
+.legend li { list-style: none; display: flex; align-items: center; gap: 8px; }
+.legend i { width: 10px; height: 10px; border-radius: 3px; flex: none; }
+.legend b { margin-left: auto; font-variant-numeric: tabular-nums; }
+.legend { padding: 0; margin: 0; }
+
+.rank-list { display: grid; gap: 4px; padding: 0; margin: 0; list-style: none; }
+.rank-list li { display: grid; grid-template-columns: 28px minmax(0, 1fr) auto; gap: 10px; align-items: center; padding: 10px 6px; border-bottom: 1px solid var(--border); }
+.rank-list li:last-child { border-bottom: 0; }
+.rank-list .n { width: 26px; height: 26px; border-radius: 8px; background: var(--surface-3); display: grid; place-items: center; font-size: .75rem; font-weight: 700; color: var(--accent-text); }
+.rank-list .name { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; background: none; border: 0; text-align: left; padding: 0; cursor: pointer; color: var(--text); }
+.rank-list .name:hover { color: var(--accent-text); }
+.rank-list small { display: block; color: var(--text-faint); font-weight: 400; }
+.rank-list .val { color: var(--text-muted); font-variant-numeric: tabular-nums; font-size: .85rem; text-align: right; }
+
+.stat-split { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.stat-split > div { padding: 12px; border-radius: 10px; background: var(--bg-elev); border: 1px solid var(--border); text-align: center; }
+.stat-split strong { display: block; font-size: 1.4rem; font-variant-numeric: tabular-nums; }
+.stat-split span { font-size: .8rem; color: var(--text-faint); }
+
+.dash-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 16px; }
+.dash-grid > .span-4 { grid-column: span 4; }
+.dash-grid > .span-5 { grid-column: span 5; }
+.dash-grid > .span-6 { grid-column: span 6; }
+.dash-grid > .span-7 { grid-column: span 7; }
+.dash-grid > .span-8 { grid-column: span 8; }
+.dash-grid > .span-12 { grid-column: span 12; }

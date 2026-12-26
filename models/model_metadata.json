@@ -1,0 +1,52 @@
+{
+    "model_version": "1.0.0",
+    "trained_at": "2026-10-08 01:30:19",
+    "total_tools": 30,
+    "total_categories": 15,
+    "vocabulary_size": 953,
+    "vectorizer_config": {
+        "ngram_range": [
+            1,
+            2
+        ],
+        "sublinear_tf": true,
+        "max_features": 2500
+    },
+    "scoring_weights": {
+        "nlp_score": 0.25,
+        "capability_score": 0.25,
+        "task_fit_score": 0.15,
+        "input_output_score": 0.15,
+        "preference_score": 0.1,
+        "rating_score": 0.1
+    },
+    "categories": [
+        "Writing",
+        "Coding",
+        "Presentation",
+        "Image Generation",
+        "Video Generation",
+        "Data Analysis",
+        "Research",
+        "Audio",
+        "Productivity",
+        "Design",
+        "Document Analysis",
+        "Study",
+        "Marketing",
+        "UI/UX",
+        "Automation"
+    ],
+    "capability_columns": [
+        "text_generation",
+        "image_generation",
+        "video_generation",
+        "audio_generation",
+        "coding",
+        "data_analysis",
+        "presentation",
+        "research",
+        "writing",
+        "design"
+    ]
+}

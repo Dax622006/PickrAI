@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#09060f">
+  <script>(function(){var t="dark";try{var v=localStorage.getItem("airs.theme");if(v==="light"||v==="dark")t=v}catch(e){}document.documentElement.setAttribute("data-theme",t)})()</script>
+  <title>{% block title %}{{ page_title|default('Pickr') }}{% endblock %} · Pickr</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ffd479'/%3E%3Cstop offset='1' stop-color='%23c18bff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='9' fill='url(%23g)'/%3E%3Cpath d='M16 6l2.2 6.8L25 15l-6.8 2.2L16 24l-2.2-6.8L7 15l6.8-2.2z' fill='%231b1024'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/responsive.css') }}">
+  {% block head %}{% endblock %}
+</head>
+<body data-page="{{ active|default('') }}">
+  <a class="skip-link" href="#main">Skip to content</a>
+  {% include 'partials/_nav.html' %}
+  <main id="main" class="page">
+    <div class="container">
+      {% block content %}{% endblock %}
+    </div>
+  </main>
+  {% include 'partials/_footer.html' %}
+  <div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+  {% if not admin_mode %}<div id="compare-tray-root"></div>{% endif %}
+
+  <script src="{{ url_for('static', filename='js/api.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/charts.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/voice.js') }}"></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

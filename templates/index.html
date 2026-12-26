@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+{% set active = 'dashboard' %}
+{% set page_title = 'Dashboard' %}
+{% block content %}
+<section class="landing" aria-labelledby="hero-h">
+  <span class="pill"><i aria-hidden="true"></i>Work-based AI tool selection</span>
+  <h1 id="hero-h">Pick the right AI tool for the job.</h1>
+  <p class="lede">Describe your task in plain language. Pickr scores every tool in the catalog and tells you why each one made the list.</p>
+  <form class="hero-form" id="hero-form" novalidate>
+    <label class="sr-only" for="hero-task">Describe your task</label>
+    <input class="input" id="hero-task" maxlength="3000" autocomplete="off" placeholder="e.g. Turn a CSV of sales data into charts for a report">
+    <button type="button" class="voice-btn" data-voice-for="hero-task" aria-label="Start voice input" aria-pressed="false" title="Voice input"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10v1a7 7 0 0 0 14 0v-1M12 18v4M8 22h8"/></svg></button>
+    <button class="btn btn-primary" type="submit">Find my tool</button>
+  </form>
+  <div class="voice-status" data-voice-status="hero-task" role="status"></div>
+  <div class="field-error" id="hero-error" role="alert"></div>
+  <p class="assure">Free to use. Compare tools side by side and save your favorites.</p>
+
+  <div class="orbs" aria-hidden="true"><span class="orb o1"></span><span class="orb o3"></span><span class="orb o2"></span></div>
+
+  <div class="sample" aria-hidden="true">
+    <div class="sample-bar">
+      <span class="sample-dots"><i></i><i></i><i></i></span>
+      <span class="sample-search">Describe your task…</span>
+      <span class="sample-tag">Sample result</span>
+    </div>
+    <div class="sample-body">
+      <div class="sample-pane">
+        <h3>Your task</h3>
+        <div class="sample-task">Turn a CSV of sales data into charts for a quarterly report.</div>
+        <div class="sample-chips"><span>Data analysis</span><span>Input: file</span><span>Output: charts</span></div>
+        <p class="sample-why"><b>Why ChatGPT ranks first:</b> it reads uploaded files, builds charts, and has a free plan.</p>
+      </div>
+      <div class="sample-pane">
+        <h3>Best matches</h3>
+        <div class="sample-result first"><span class="logo">C</span><span><strong>ChatGPT</strong><small>Reads files, builds charts</small></span><span class="score">92</span><span class="meter"><i style="width:92%"></i></span></div>
+        <div class="sample-result"><span class="logo">C</span><span><strong>Claude</strong><small>Analyzes files, explains results</small></span><span class="score">88</span><span class="meter"><i style="width:88%"></i></span></div>
+        <div class="sample-result"><span class="logo">G</span><span><strong>Google Gemini</strong><small>Works with Sheets and Docs</small></span><span class="score">81</span><span class="meter"><i style="width:81%"></i></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-gap" aria-label="Key metrics">
+  <div class="kpi-grid" id="dash-kpis"></div>
+</section>
+
+<div class="dash-grid" style="margin-top:20px">
+  <section class="card span-7" aria-labelledby="recent-h">
+    <div class="card-title"><h2 id="recent-h">Recent recommendation sessions</h2><a class="btn btn-sm btn-ghost" href="/history">View all</a></div>
+    <div id="dash-recent"></div>
+  </section>
+  <section class="card span-5" aria-labelledby="popular-h">
+    <div class="card-title"><h2 id="popular-h">Most recommended</h2><a class="btn btn-sm btn-ghost" href="/analytics">Analytics</a></div>
+    <div id="dash-popular"></div>
+  </section>
+  <section class="card span-6" aria-labelledby="cats-h">
+    <div class="card-title"><h2 id="cats-h">Catalog by category</h2><a class="btn btn-sm btn-ghost" href="/tools">Browse tools</a></div>
+    <div class="chart" id="dash-cats"></div>
+  </section>
+  <section class="card span-6" aria-labelledby="top-h">
+    <div class="card-title"><h2 id="top-h">Top-rated tools</h2><a class="btn btn-sm btn-ghost" href="/compare">Compare</a></div>
+    <div id="dash-top"></div>
+  </section>
+</div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>{% endblock %}

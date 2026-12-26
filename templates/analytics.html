@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% from 'partials/_macros.html' import page_header %}
+{% block content %}
+{% call page_header('Analytics', 'Usage & catalog insights', 'Live aggregates from the recommendation database. Charts appear only where there is data to show.') %}
+  <button type="button" class="btn" id="an-refresh">↻ Refresh</button>
+{% endcall %}
+<div id="analytics-root" aria-live="polite"></div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>{% endblock %}

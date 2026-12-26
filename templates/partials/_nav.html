@@ -1,0 +1,35 @@
+{# Shared navigation. `active` is set by the page route (or by `{% set active = ... %}` in the child template). #}
+{% set nav_items = [
+  ('dashboard', '/', 'Dashboard'),
+  ('recommend', '/recommend', 'Recommend'),
+  ('tools', '/tools', 'Tools'),
+  ('compare', '/compare', 'Compare'),
+  ('history', '/history', 'History'),
+  ('saved', '/saved', 'Saved'),
+  ('feedback', '/feedback', 'Feedback'),
+  ('analytics', '/analytics', 'Analytics'),
+  ('about', '/about', 'About')
+] %}
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="{{ '/admin' if admin_mode else '/' }}" aria-label="Pickr home">
+      <span class="brand-mark" aria-hidden="true">P</span>
+      <span>{{ 'Pickr Admin' if admin_mode else 'Pickr' }}</span>
+    </a>
+    {% if not admin_mode %}
+    <nav class="nav-links" id="nav-links" aria-label="Main">
+      {% for key, href, label in nav_items %}
+        <a href="{{ href }}" {% if active == key %}aria-current="page"{% endif %}>{{ label }}{% if key == 'compare' %}<span class="badge-count" id="nav-compare-count" hidden>0</span>{% endif %}</a>
+      {% endfor %}
+    </nav>
+    {% endif %}
+    <div class="nav-right">
+      <button type="button" class="btn btn-ghost btn-icon theme-toggle" id="theme-toggle" aria-label="Switch to light mode" title="Switch to light mode"><span aria-hidden="true">☀</span></button>
+      {% if not admin_mode %}<button type="button" class="user-chip" id="user-chip" aria-haspopup="dialog" title="Your profile">
+        <span class="avatar" id="user-avatar" aria-hidden="true">?</span>
+        <span class="user-name" id="user-name">Set up profile</span>
+      </button>{% endif %}
+    </div>
+    {% if not admin_mode %}<button type="button" class="btn btn-ghost btn-icon nav-toggle" id="nav-toggle" aria-controls="nav-links" aria-expanded="false" aria-label="Toggle navigation">☰</button>{% endif %}
+  </div>
+</header>

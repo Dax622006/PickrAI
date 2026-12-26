@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% from 'partials/_macros.html' import page_header %}
+{% block content %}
+{% call page_header('History', 'Recommendation history', 'Every request is stored with its detected requirements and ranked results so you can revisit or repeat it.') %}
+  <a class="btn btn-primary" href="/recommend">✦ New recommendation</a>
+{% endcall %}
+
+<div class="card" style="margin-bottom:16px">
+  <div class="row between">
+    <div class="seg" id="h-scope" role="group" aria-label="Which sessions to show">
+      <button type="button" data-scope="all" aria-pressed="true">All sessions</button>
+      <button type="button" data-scope="mine" aria-pressed="false">My sessions</button>
+    </div>
+    <div class="row">
+      <div class="field" style="min-width:220px"><label class="sr-only" for="h-filter">Search sessions</label><input class="input" id="h-filter" type="search" placeholder="Search requests…" autocomplete="off"></div>
+      <div class="field"><label class="sr-only" for="h-limit">Number of sessions</label>
+        <select class="select" id="h-limit" style="width:auto"><option value="10">Last 10</option><option value="20" selected>Last 20</option><option value="50">Last 50</option><option value="100">Last 100</option></select></div>
+      <button type="button" class="btn btn-icon btn-ghost" id="h-refresh" aria-label="Refresh history" title="Refresh">↻</button>
+    </div>
+  </div>
+  <div class="muted" id="h-count" style="margin-top:10px;font-size:.85rem" aria-live="polite"></div>
+</div>
+<div id="history-root" aria-live="polite"></div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/library.js') }}"></script>{% endblock %}

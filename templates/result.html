@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% from 'partials/_macros.html' import page_header %}
+{% block content %}
+{% call page_header('Recommendation results', 'Your ranked recommendations', 'A closer look at one recommendation session, with the reasoning behind every match.') %}
+  <a class="btn" href="/recommend">✦ New recommendation</a>
+{% endcall %}
+<div id="result-root" aria-live="polite"><div class="skeleton" style="min-height:180px"></div></div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/recommendation.js') }}"></script>{% endblock %}

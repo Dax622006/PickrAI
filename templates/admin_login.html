@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block head %}<meta name="robots" content="noindex, nofollow">{% endblock %}
+{% block content %}
+<div style="max-width:420px;margin:48px auto 0">
+  <form class="card stack" id="admin-login-form" novalidate aria-labelledby="al-h">
+    <div>
+      <div class="eyebrow">Restricted</div>
+      <h1 id="al-h" style="font-size:1.6rem;margin:0">Sign in</h1>
+    </div>
+    <div class="alert error" id="al-alert" role="alert" hidden></div>
+    <div class="field">
+      <label for="al-user">Username</label>
+      <input class="input" id="al-user" name="username" autocomplete="username" autocapitalize="off" spellcheck="false" autofocus>
+    </div>
+    <div class="field">
+      <label for="al-pass">Password</label>
+      <input class="input" id="al-pass" name="password" type="password" autocomplete="current-password">
+    </div>
+    <button type="submit" class="btn btn-primary" id="al-submit">Sign in</button>
+  </form>
+</div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/admin.js') }}"></script>{% endblock %}

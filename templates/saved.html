@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% from 'partials/_macros.html' import page_header %}
+{% block content %}
+{% call page_header('Saved tools', 'Your shortlist', 'Tools you bookmarked from the catalog or from a recommendation.') %}
+  <div class="row" id="saved-actions" hidden><a class="btn btn-primary" id="saved-compare" href="/compare">⇄ Compare saved tools</a></div>
+{% endcall %}
+<div class="toolbar-meta"><span id="saved-meta" aria-live="polite"></span></div>
+<div id="saved-root" aria-live="polite"></div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/library.js') }}"></script>{% endblock %}

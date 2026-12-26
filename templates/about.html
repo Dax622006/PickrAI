@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% from 'partials/_macros.html' import page_header %}
+{% block content %}
+{{ page_header('About', 'Work-based AI tool selection', 'Pickr helps people choose an AI tool for a specific piece of work, and shows its reasoning instead of just a name.') }}
+
+<div class="layout-2">
+  <div class="stack">
+    <section class="card" aria-labelledby="how-h">
+      <h2 id="how-h">How a recommendation is made</h2>
+      <ol class="steps">
+        <li><div><h3>You describe the task</h3><p>Plain language, up to 3,000 characters. Optional filters narrow the field by pricing, difficulty, category, platform or free plans.</p></div></li>
+        <li><div><h3>The engine extracts requirements</h3><p>The text is normalized and matched against 15 work-task categories (writing, coding, data analysis, presentations, design and more), detecting inputs, outputs and budget hints.</p></div></li>
+        <li><div><h3>Every tool is scored on six factors</h3><p>Text similarity (TF-IDF with cosine similarity), capability match, task fit, input/output fit, preference &amp; budget, and rating, combined with default weights of 25 / 25 / 15 / 15 / 10 / 10 percent.</p></div></li>
+        <li><div><h3>Results are ranked and explained</h3><p>You get a 0–100 match score, the factor breakdown, and human-readable reasons for each tool.</p></div></li>
+        <li><div><h3>Everything is stored</h3><p>Each request is saved to a session so it appears in your history and in the analytics. Feedback and bookmarks close the loop.</p></div></li>
+      </ol>
+    </section>
+    <section class="card" aria-labelledby="cap-h">
+      <h2 id="cap-h">What you can do here</h2>
+      <div class="grid cols-2">
+        <div><h3>Recommend</h3><p class="muted">Ranked tools with scores, reasons and a breakdown. <a href="/recommend">Open the Studio</a></p></div>
+        <div><h3>Browse</h3><p class="muted">Search and filter the catalog, then inspect strengths, limits and alternatives. <a href="/tools">Open the catalog</a></p></div>
+        <div><h3>Compare</h3><p class="muted">Line up two to five tools and see exactly where they differ. <a href="/compare">Open comparison</a></p></div>
+        <div><h3>Save &amp; review</h3><p class="muted">Keep a shortlist, revisit past sessions, and leave feedback. <a href="/saved">Saved</a> · <a href="/history">History</a> · <a href="/feedback">Feedback</a></p></div>
+      </div>
+    </section>
+  </div>
+
+  <aside class="stack">
+    <section class="card" aria-labelledby="stack-h">
+      <h2 id="stack-h">Under the hood</h2>
+      <ul class="stack" style="list-style:none;padding:0">
+        <li><strong>Backend</strong><div class="muted">Flask JSON API under <code class="mono">/api</code></div></li>
+        <li><strong>Data</strong><div class="muted">SQLite: tools, features, sessions, feedback, bookmarks</div></li>
+        <li><strong>ML</strong><div class="muted">scikit-learn TF-IDF, cosine similarity, rule-based requirement extraction</div></li>
+        <li><strong>Frontend</strong><div class="muted">Server-rendered pages with vanilla JavaScript and CSS</div></li>
+      </ul>
+    </section>
+    <section class="card" aria-labelledby="note-h">
+      <h2 id="note-h">Good to know</h2>
+      <ul class="stack muted" style="padding-left:1.1em">
+        <li>Match scores rank tools against each other for your request; they are not a guarantee of quality.</li>
+        <li>A profile is a username and password stored in the database (the password is hashed). Log in any time to see your saved tools and sessions.</li>
+        <li>Catalog ratings and capabilities come from the project dataset and may not reflect each vendor's latest changes.</li>
+      </ul>
+    </section>
+  </aside>
+</div>
+{% endblock %}

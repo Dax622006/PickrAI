@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% from 'partials/_macros.html' import page_header %}
+{% block head %}<meta name="robots" content="noindex, nofollow">{% endblock %}
+{% block content %}
+{% call page_header('Administration', 'Admin overview', 'Registered users, recent feedback and recent recommendation sessions.') %}
+  <div class="row"><button type="button" class="btn" id="admin-refresh">↻ Refresh</button><button type="button" class="btn btn-danger" id="admin-logout">Sign out</button></div>
+{% endcall %}
+<div id="admin-root" aria-live="polite"><div class="skeleton" style="min-height:200px"></div></div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/admin.js') }}"></script>{% endblock %}

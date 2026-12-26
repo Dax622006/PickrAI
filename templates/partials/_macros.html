@@ -1,0 +1,10 @@
+{% macro page_header(eyebrow, title, subtitle) -%}
+<div class="page-header">
+  <div>
+    {% if eyebrow %}<div class="eyebrow">{{ eyebrow }}</div>{% endif %}
+    <h1>{{ title }}</h1>
+    {% if subtitle %}<p>{{ subtitle }}</p>{% endif %}
+  </div>
+  {{ caller() if caller else '' }}
+</div>
+{%- endmacro %}

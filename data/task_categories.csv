@@ -1,0 +1,16 @@
+task_id,task_category,keywords,common_inputs,expected_outputs,description
+1,Writing,"essay,report,article,blog,content,write,rewriting,proofread,grammar,copywriting","Text,File","Text,Rewrite,Summary",Writing and communication
+2,Coding,"code,programming,developer,debug,bug,software,website,script,python,java,javascript,app,api","Text,Code,File","Code,Application,Tests,Explanation",Software development and debugging
+3,Presentation,"ppt,pptx,slides,presentation,seminar,deck,slide,lecture,keynote","Text,File,Image","Presentation,Slides,Speaker notes",Academic and professional presentations
+4,Image Generation,"image,picture,poster,illustration,logo,art,graphic,photo,thumbnail","Text,Image","Image,Graphic,Artwork",Generating visual assets
+5,Video Generation,"video,reel,animation,clip,movie,avatar,text-to-video,image-to-video","Text,Image,Video","Video,Animation,Avatar",AI video generation
+6,Data Analysis,"csv,excel,data,analysis,graph,chart,dataset,statistics,visualization,table,pandas","File,Text","Analysis,Chart,Summary,Table",Structured data analysis
+7,Research,"research,paper,study,source,citation,literature,academic,information,evidence","Text,File","Summary,Research notes,Sources",Research and evidence gathering
+8,Audio,"voice,podcast,music,song,voiceover,tts,speech,audio,narration","Text,Audio","Audio,Music,Voice",Audio and voice generation
+9,Productivity,"notes,meeting,summary,organize,workflow,task,planning,minutes","Text,Audio,File","Summary,Workflow,Document,Action items",Productivity assistance
+10,Design,"design,ui,graphic,branding,banner,thumbnail,creative,ux,wireframe,website","Text,Image,File","Design,Image,Prototype,Website",Visual and UI/UX design
+11,Document Analysis,"pdf,document,summarize,extract,compare,contract,notes,report","File,Text","Summary,Analysis,Table,Key points",Document understanding
+12,Study,"learn,study,exam,quiz,explain,notes,flashcards,student,tutor,practice","Text,File","Explanation,Notes,Questions,Study plan",Learning and study support
+13,Marketing,"marketing,advertising,ad,copy,campaign,brand,social media,seo,content","Text,Image,File","Copy,Campaign,Image,Content",Marketing content
+14,UI/UX,"ui,ux,interface,prototype,wireframe,app design,user flow","Text,Image,File","UI,Prototype,Design,Wireframe",Interface and experience design
+15,Automation,"automate,workflow,integration,trigger,task,apps,process","Text,File,App data","Workflow,Automation,Task",Workflow automation

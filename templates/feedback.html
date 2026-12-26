@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% from 'partials/_macros.html' import page_header %}
+{% block content %}
+{{ page_header('Feedback', 'Tell us how a tool worked out', 'Ratings and comments feed the analytics and help others judge a tool.') }}
+<div class="layout-2">
+  <form class="card stack" id="fb-form" novalidate aria-labelledby="fb-h">
+    <h2 id="fb-h" style="margin:0">Your feedback</h2>
+    <div class="alert" id="fb-alert" role="status" hidden></div>
+    <div class="field">
+      <label for="fb-tool">Tool <span aria-hidden="true">*</span></label>
+      <select class="select" id="fb-tool" required aria-describedby="fb-tool-err"><option value="">Loading tools…</option></select>
+      <div class="field-error" id="fb-tool-err" data-err="tool" role="alert"></div>
+    </div>
+    <div class="field">
+      <span class="label" id="fb-rating-lbl">Rating <span class="faint">(optional)</span></span>
+      <div class="row"><div class="stars" id="fb-stars" role="group" aria-labelledby="fb-rating-lbl"></div><span class="muted" id="fb-rating-label">Not rated</span></div>
+    </div>
+    <fieldset class="field" style="border:0;padding:0;margin:0">
+      <legend class="label" style="padding:0;margin-bottom:6px">Was it helpful? <span class="faint">(optional)</span></legend>
+      <div class="seg" style="width:fit-content">
+        <label class="seg-opt"><input type="radio" name="helpful" value="" checked class="sr-only"><span>No answer</span></label>
+        <label class="seg-opt"><input type="radio" name="helpful" value="1" class="sr-only"><span>👍 Helpful</span></label>
+        <label class="seg-opt"><input type="radio" name="helpful" value="0" class="sr-only"><span>👎 Not helpful</span></label>
+      </div>
+    </fieldset>
+    <div class="field">
+      <div class="row between"><label for="fb-comment">Comment <span class="faint">(optional)</span></label><span class="counter" id="fb-count">0 / 2,000</span></div>
+      <textarea class="textarea" id="fb-comment" rows="5" placeholder="What worked well? What could be better?" aria-describedby="fb-comment-err"></textarea>
+      <div class="field-error" data-err="comment" id="fb-comment-err" role="alert"></div>
+    </div>
+    <div class="field-error" data-err="any" role="alert"></div>
+    <div class="alert info" id="fb-session" hidden></div>
+    <div class="muted" id="fb-who" style="font-size:.88rem"></div>
+    <div class="row"><button type="submit" class="btn btn-primary" id="fb-submit">Submit feedback</button></div>
+  </form>
+  <aside class="card panel-sticky" aria-labelledby="fb-recent-h">
+    <h2 id="fb-recent-h">What others said</h2>
+    <div id="fb-recent"><p class="muted" style="margin:0">Select a tool to see recent feedback.</p></div>
+  </aside>
+</div>
+<style>
+  .seg-opt { position: relative; cursor: pointer; }
+  .seg-opt span { display: block; padding: 7px 14px; border-radius: 8px; color: var(--text-muted); font-weight: 600; font-size: .85rem; }
+  .seg-opt input:checked + span { background: var(--accent-soft); color: var(--on-soft); box-shadow: inset 0 0 0 1px rgba(99, 102, 241, .5); }
+  .seg-opt input:focus-visible + span { outline: 2px solid var(--accent-text); outline-offset: 2px; }
+</style>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/library.js') }}"></script>{% endblock %}

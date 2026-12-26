@@ -1,0 +1,451 @@
+tool_id,task_id,task_category,fit_score
+1,1,Writing,1
+1,2,Coding,1
+1,3,Presentation,1
+1,4,Image Generation,1
+1,5,Video Generation,1
+1,6,Data Analysis,1
+1,7,Research,1
+1,8,Audio,1
+1,9,Productivity,1
+1,10,Design,1
+1,11,Document Analysis,1
+1,12,Study,1
+1,13,Marketing,1
+1,14,UI/UX,1
+1,15,Automation,1
+2,1,Writing,1
+2,2,Coding,1
+2,3,Presentation,1
+2,4,Image Generation,1
+2,5,Video Generation,1
+2,6,Data Analysis,1
+2,7,Research,1
+2,8,Audio,1
+2,9,Productivity,1
+2,10,Design,1
+2,11,Document Analysis,1
+2,12,Study,1
+2,13,Marketing,1
+2,14,UI/UX,1
+2,15,Automation,1
+3,1,Writing,1
+3,2,Coding,1
+3,3,Presentation,1
+3,4,Image Generation,1
+3,5,Video Generation,1
+3,6,Data Analysis,1
+3,7,Research,1
+3,8,Audio,1
+3,9,Productivity,1
+3,10,Design,1
+3,11,Document Analysis,1
+3,12,Study,1
+3,13,Marketing,1
+3,14,UI/UX,1
+3,15,Automation,1
+4,1,Writing,1
+4,2,Coding,1
+4,3,Presentation,1
+4,4,Image Generation,1
+4,5,Video Generation,1
+4,6,Data Analysis,1
+4,7,Research,1
+4,8,Audio,1
+4,9,Productivity,1
+4,10,Design,1
+4,11,Document Analysis,1
+4,12,Study,1
+4,13,Marketing,1
+4,14,UI/UX,1
+4,15,Automation,1
+5,1,Writing,1
+5,2,Coding,1
+5,3,Presentation,1
+5,4,Image Generation,1
+5,5,Video Generation,1
+5,6,Data Analysis,1
+5,7,Research,5
+5,8,Audio,1
+5,9,Productivity,1
+5,10,Design,1
+5,11,Document Analysis,1
+5,12,Study,1
+5,13,Marketing,1
+5,14,UI/UX,1
+5,15,Automation,1
+6,1,Writing,1
+6,2,Coding,1
+6,3,Presentation,1
+6,4,Image Generation,1
+6,5,Video Generation,1
+6,6,Data Analysis,1
+6,7,Research,1
+6,8,Audio,1
+6,9,Productivity,1
+6,10,Design,5
+6,11,Document Analysis,1
+6,12,Study,1
+6,13,Marketing,1
+6,14,UI/UX,1
+6,15,Automation,1
+7,1,Writing,1
+7,2,Coding,1
+7,3,Presentation,5
+7,4,Image Generation,1
+7,5,Video Generation,1
+7,6,Data Analysis,1
+7,7,Research,1
+7,8,Audio,1
+7,9,Productivity,1
+7,10,Design,1
+7,11,Document Analysis,1
+7,12,Study,1
+7,13,Marketing,1
+7,14,UI/UX,1
+7,15,Automation,1
+8,1,Writing,1
+8,2,Coding,1
+8,3,Presentation,5
+8,4,Image Generation,1
+8,5,Video Generation,1
+8,6,Data Analysis,1
+8,7,Research,1
+8,8,Audio,1
+8,9,Productivity,1
+8,10,Design,1
+8,11,Document Analysis,1
+8,12,Study,1
+8,13,Marketing,1
+8,14,UI/UX,1
+8,15,Automation,1
+9,1,Writing,1
+9,2,Coding,1
+9,3,Presentation,5
+9,4,Image Generation,1
+9,5,Video Generation,1
+9,6,Data Analysis,1
+9,7,Research,1
+9,8,Audio,1
+9,9,Productivity,1
+9,10,Design,1
+9,11,Document Analysis,1
+9,12,Study,1
+9,13,Marketing,1
+9,14,UI/UX,1
+9,15,Automation,1
+10,1,Writing,1
+10,2,Coding,5
+10,3,Presentation,1
+10,4,Image Generation,1
+10,5,Video Generation,1
+10,6,Data Analysis,1
+10,7,Research,1
+10,8,Audio,1
+10,9,Productivity,1
+10,10,Design,1
+10,11,Document Analysis,1
+10,12,Study,1
+10,13,Marketing,1
+10,14,UI/UX,1
+10,15,Automation,1
+11,1,Writing,1
+11,2,Coding,5
+11,3,Presentation,1
+11,4,Image Generation,1
+11,5,Video Generation,1
+11,6,Data Analysis,1
+11,7,Research,1
+11,8,Audio,1
+11,9,Productivity,1
+11,10,Design,1
+11,11,Document Analysis,1
+11,12,Study,1
+11,13,Marketing,1
+11,14,UI/UX,1
+11,15,Automation,1
+12,1,Writing,1
+12,2,Coding,5
+12,3,Presentation,1
+12,4,Image Generation,1
+12,5,Video Generation,1
+12,6,Data Analysis,1
+12,7,Research,1
+12,8,Audio,1
+12,9,Productivity,1
+12,10,Design,1
+12,11,Document Analysis,1
+12,12,Study,1
+12,13,Marketing,1
+12,14,UI/UX,1
+12,15,Automation,1
+13,1,Writing,1
+13,2,Coding,5
+13,3,Presentation,1
+13,4,Image Generation,1
+13,5,Video Generation,1
+13,6,Data Analysis,1
+13,7,Research,1
+13,8,Audio,1
+13,9,Productivity,1
+13,10,Design,1
+13,11,Document Analysis,1
+13,12,Study,1
+13,13,Marketing,1
+13,14,UI/UX,1
+13,15,Automation,1
+14,1,Writing,1
+14,2,Coding,5
+14,3,Presentation,1
+14,4,Image Generation,1
+14,5,Video Generation,1
+14,6,Data Analysis,1
+14,7,Research,1
+14,8,Audio,1
+14,9,Productivity,1
+14,10,Design,1
+14,11,Document Analysis,1
+14,12,Study,1
+14,13,Marketing,1
+14,14,UI/UX,1
+14,15,Automation,1
+15,1,Writing,1
+15,2,Coding,1
+15,3,Presentation,1
+15,4,Image Generation,1
+15,5,Video Generation,1
+15,6,Data Analysis,1
+15,7,Research,1
+15,8,Audio,1
+15,9,Productivity,1
+15,10,Design,1
+15,11,Document Analysis,1
+15,12,Study,1
+15,13,Marketing,1
+15,14,UI/UX,1
+15,15,Automation,1
+16,1,Writing,1
+16,2,Coding,1
+16,3,Presentation,1
+16,4,Image Generation,1
+16,5,Video Generation,1
+16,6,Data Analysis,1
+16,7,Research,1
+16,8,Audio,1
+16,9,Productivity,1
+16,10,Design,1
+16,11,Document Analysis,1
+16,12,Study,1
+16,13,Marketing,1
+16,14,UI/UX,1
+16,15,Automation,1
+17,1,Writing,1
+17,2,Coding,1
+17,3,Presentation,1
+17,4,Image Generation,1
+17,5,Video Generation,1
+17,6,Data Analysis,1
+17,7,Research,1
+17,8,Audio,1
+17,9,Productivity,1
+17,10,Design,1
+17,11,Document Analysis,1
+17,12,Study,1
+17,13,Marketing,1
+17,14,UI/UX,1
+17,15,Automation,1
+18,1,Writing,1
+18,2,Coding,1
+18,3,Presentation,1
+18,4,Image Generation,1
+18,5,Video Generation,1
+18,6,Data Analysis,1
+18,7,Research,1
+18,8,Audio,1
+18,9,Productivity,1
+18,10,Design,1
+18,11,Document Analysis,1
+18,12,Study,1
+18,13,Marketing,1
+18,14,UI/UX,1
+18,15,Automation,1
+19,1,Writing,1
+19,2,Coding,1
+19,3,Presentation,1
+19,4,Image Generation,1
+19,5,Video Generation,1
+19,6,Data Analysis,1
+19,7,Research,1
+19,8,Audio,1
+19,9,Productivity,1
+19,10,Design,1
+19,11,Document Analysis,1
+19,12,Study,1
+19,13,Marketing,1
+19,14,UI/UX,1
+19,15,Automation,1
+20,1,Writing,1
+20,2,Coding,1
+20,3,Presentation,1
+20,4,Image Generation,1
+20,5,Video Generation,1
+20,6,Data Analysis,1
+20,7,Research,1
+20,8,Audio,1
+20,9,Productivity,1
+20,10,Design,1
+20,11,Document Analysis,1
+20,12,Study,1
+20,13,Marketing,1
+20,14,UI/UX,1
+20,15,Automation,1
+21,1,Writing,1
+21,2,Coding,1
+21,3,Presentation,1
+21,4,Image Generation,1
+21,5,Video Generation,1
+21,6,Data Analysis,1
+21,7,Research,1
+21,8,Audio,1
+21,9,Productivity,1
+21,10,Design,1
+21,11,Document Analysis,1
+21,12,Study,1
+21,13,Marketing,1
+21,14,UI/UX,1
+21,15,Automation,1
+22,1,Writing,1
+22,2,Coding,1
+22,3,Presentation,1
+22,4,Image Generation,1
+22,5,Video Generation,1
+22,6,Data Analysis,1
+22,7,Research,1
+22,8,Audio,1
+22,9,Productivity,1
+22,10,Design,1
+22,11,Document Analysis,1
+22,12,Study,1
+22,13,Marketing,1
+22,14,UI/UX,1
+22,15,Automation,1
+23,1,Writing,1
+23,2,Coding,1
+23,3,Presentation,1
+23,4,Image Generation,1
+23,5,Video Generation,1
+23,6,Data Analysis,1
+23,7,Research,1
+23,8,Audio,5
+23,9,Productivity,1
+23,10,Design,1
+23,11,Document Analysis,1
+23,12,Study,1
+23,13,Marketing,1
+23,14,UI/UX,1
+23,15,Automation,1
+24,1,Writing,1
+24,2,Coding,1
+24,3,Presentation,1
+24,4,Image Generation,1
+24,5,Video Generation,1
+24,6,Data Analysis,1
+24,7,Research,1
+24,8,Audio,5
+24,9,Productivity,1
+24,10,Design,1
+24,11,Document Analysis,1
+24,12,Study,1
+24,13,Marketing,1
+24,14,UI/UX,1
+24,15,Automation,1
+25,1,Writing,1
+25,2,Coding,1
+25,3,Presentation,1
+25,4,Image Generation,1
+25,5,Video Generation,1
+25,6,Data Analysis,1
+25,7,Research,5
+25,8,Audio,1
+25,9,Productivity,1
+25,10,Design,1
+25,11,Document Analysis,1
+25,12,Study,1
+25,13,Marketing,1
+25,14,UI/UX,1
+25,15,Automation,1
+26,1,Writing,1
+26,2,Coding,1
+26,3,Presentation,1
+26,4,Image Generation,1
+26,5,Video Generation,1
+26,6,Data Analysis,1
+26,7,Research,5
+26,8,Audio,1
+26,9,Productivity,1
+26,10,Design,1
+26,11,Document Analysis,1
+26,12,Study,1
+26,13,Marketing,1
+26,14,UI/UX,1
+26,15,Automation,1
+27,1,Writing,1
+27,2,Coding,1
+27,3,Presentation,1
+27,4,Image Generation,1
+27,5,Video Generation,1
+27,6,Data Analysis,1
+27,7,Research,5
+27,8,Audio,1
+27,9,Productivity,1
+27,10,Design,1
+27,11,Document Analysis,1
+27,12,Study,1
+27,13,Marketing,1
+27,14,UI/UX,1
+27,15,Automation,1
+28,1,Writing,1
+28,2,Coding,1
+28,3,Presentation,1
+28,4,Image Generation,1
+28,5,Video Generation,1
+28,6,Data Analysis,1
+28,7,Research,1
+28,8,Audio,1
+28,9,Productivity,5
+28,10,Design,1
+28,11,Document Analysis,1
+28,12,Study,1
+28,13,Marketing,1
+28,14,UI/UX,1
+28,15,Automation,1
+29,1,Writing,1
+29,2,Coding,1
+29,3,Presentation,1
+29,4,Image Generation,1
+29,5,Video Generation,1
+29,6,Data Analysis,1
+29,7,Research,1
+29,8,Audio,1
+29,9,Productivity,5
+29,10,Design,1
+29,11,Document Analysis,1
+29,12,Study,1
+29,13,Marketing,1
+29,14,UI/UX,1
+29,15,Automation,1
+30,1,Writing,1
+30,2,Coding,1
+30,3,Presentation,1
+30,4,Image Generation,1
+30,5,Video Generation,1
+30,6,Data Analysis,1
+30,7,Research,1
+30,8,Audio,1
+30,9,Productivity,5
+30,10,Design,1
+30,11,Document Analysis,1
+30,12,Study,1
+30,13,Marketing,1
+30,14,UI/UX,1
+30,15,Automation,1

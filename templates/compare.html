@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% from 'partials/_macros.html' import page_header %}
+{% block content %}
+{% call page_header('Comparison', 'Compare tools side by side', 'Pick 2–5 tools. Differences are highlighted, and the best value in a row is called out.') %}
+  <label class="switch"><input type="checkbox" id="cmp-diff"><span class="track" aria-hidden="true"></span><span>Show differences only</span></label>
+{% endcall %}
+
+<section class="card stack" aria-labelledby="cmp-sel-h" style="margin-bottom:20px">
+  <div class="row between"><h2 id="cmp-sel-h" style="margin:0">Selected tools <span class="faint" id="cmp-count" style="font-weight:500">0 / 5</span></h2>
+    <button type="button" class="btn btn-sm btn-ghost" id="cmp-clear" hidden>Clear all</button></div>
+  <div class="compare-picks" id="cmp-picks"></div>
+  <div class="field"><label for="cmp-filter">Add a tool</label><input class="input" id="cmp-filter" type="search" placeholder="Filter by name or category…" autocomplete="off"></div>
+  <div class="chips" id="cmp-options"></div>
+</section>
+
+<div id="cmp-output" aria-live="polite"></div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/comparison.js') }}"></script>{% endblock %}
